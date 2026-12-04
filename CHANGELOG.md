@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.10.0
+
+- PR7-L's last release. PR7-L is now the **TAGS** section of **PR7-H** (0.8.0 and later), the family's renamer and
+  media manager: everything PR7-L does is there, with the same menus and keys.
+- At start PR7-L says so and offers the way over:
+  - PR7-H 0.8 or later installed: **OPEN PR7-H** (the same files, in TAGS) or **UNINSTALL PR7-L** (opens PR7-H,
+    then PR7-L's own uninstaller).
+  - PR7-H older or missing: **GET PR7-H**. Uninstalling isn't offered then, so nobody is left without a tag editor.
+  - **KEEP USING PR7-L** carries on as before, and "Don't show this again" stops the question.
+- PR7-H's first start brings over PR7-L's settings: saved actions, export templates, options, the folders that were
+  open, and the Discogs token. Uninstalling PR7-L doesn't remove them, so the order doesn't matter.
+- PR7-U no longer offers PR7-L for new installs.
+
 ## 0.9.4
 
 - The family list (`family.py`) knows the newest Paragon app: PR7-H (batch renamer and media manager),

@@ -1,5 +1,9 @@
 # Paragon PR7-L
 
+> **Retired.** PR7-L is now the **TAGS** section of [Paragon PR7-H](https://github.com/ARYEZ/Paragon-PR7-H) (0.8.0
+> and later), with all of its features, menus and keys. PR7-L 0.10.0 is the last release: at start it offers to open
+> PR7-H and to uninstall PR7-L. PR7-H brings PR7-L's settings over on its first start.
+
 The Paragon family's tag editor. It works the way **Mp3tag** works and wears the family's look (Paragon PR7-Z,
 PR7-W, the PR7 plugins): tag panel and cover on the left, the file grid on the right, Mp3tag's menus and keys.
 

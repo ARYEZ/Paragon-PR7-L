@@ -1,4 +1,4 @@
-"""Start PR7-L.
+"""Start PR7-L. (Its last release: at start it offers PR7-H, whose TAGS section is PR7-L now; see farewell.py.)
 
     PR7-L.exe [folder | files ...]     open them (Mp3tag's /fp:<folder> works too)
     PR7-L.exe --explorer PATH          from Explorer's "PR7-L" item: PR7-Ls started together (one per selected
@@ -114,6 +114,9 @@ def main(argv: list[str] | None = None) -> int:
     icon = os.path.join(os.path.dirname(__file__), "icons", "app.ico")
     if os.path.exists(icon):
         app.setWindowIcon(QIcon(icon))
+    from . import farewell
+    if farewell.run(paths) == "quit":      # PR7-L is retired: PR7-H's TAGS section does all of this (farewell.py)
+        return 0
     w = MainWindow(paths)
     # one finish for the family: follow a switch made in another family app (finish.py)
     from PySide6.QtCore import QTimer
